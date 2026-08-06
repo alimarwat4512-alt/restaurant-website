@@ -6,17 +6,7 @@ A modern, elegant, and fully responsive fine dining restaurant website built wit
 
 ##  Preview
 
-> Add a screenshot of the homepage here.
-
-Example:
-
-![Marenza Restaurant Website](images/preview.png)
-
-
-
-##  Live Demo
-
-https://your-live-demo-link.com
+[https://your-live-demo-link.com](http://127.0.0.1:5500/iindex.html)
 
 
 
@@ -125,29 +115,6 @@ This project was built to practice:
 - Dark/Light mode
 - Menu filtering
 - Search functionality
-
-
-
-##  Getting Started
-
-Clone the repository
-
-```bash
-git clone git@github.com:alimarwat4512-alt/restaurant-website.git
-```
-
-Navigate to the project folder
-
-```bash
-cd restaurant-website
-```
-
-Open the project
-
-```text
-Open index.html in your preferred web browser.
-```
-
 
 
 ##  License
